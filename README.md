@@ -111,3 +111,7 @@ rate limiting and its window reset, the HTML page, `/docs`, and persistence acro
 - The rate limiter is in memory, so limits are per process. With several workers, or behind a reverse proxy (where every request comes from the proxy IP), move limiting to the proxy or a shared store such as Redis, and read the client IP from a trusted `X-Forwarded-For`.
 - No authentication: anyone who can reach the service can create links and read stats.
 - SQLite suits a single host; switch to PostgreSQL for multi-host deployments.
+
+## Licence
+
+Code: MIT, see [LICENSE](LICENSE).
